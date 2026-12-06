@@ -1,0 +1,23 @@
+version = "1.0"
+
+[task]
+name = "erick-wangombe/regex-engine"
+description = "Implement a Python-compatible regular-expression engine from scratch (groups, backreferences, lookaround, flags) that never backtracks catastrophically; graded against Python's re by a hidden differential fuzzer."
+
+[metadata]
+author_name = "Erick Wang'ombe"
+difficulty = "hard"
+category = "software-engineering"
+tags = ["regex", "parsing", "automata", "backtracking", "python"]
+
+[verifier]
+timeout_sec = 1800.0
+
+[agent]
+timeout_sec = 72000.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

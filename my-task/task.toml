@@ -1,0 +1,22 @@
+version = "1.0"
+[task]
+name = "erick-wangombe/invoice-api-security"
+description = "Find and fix an IDOR and a SQL injection in a Flask invoice API, then write a security report."
+
+[metadata]
+author_name = "Erick Wang'ombe"
+difficulty = "easy"
+category = "security"
+tags = ["web", "idor", "sql-injection", "patching"]
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 72000.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
